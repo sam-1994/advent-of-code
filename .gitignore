@@ -45,3 +45,7 @@ Thumbs.db
 
 test-output
 input.txt
+
+.claude/worktrees
+.nx/polygraph
+.nx/self-healing
