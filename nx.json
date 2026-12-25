@@ -40,7 +40,7 @@
       "options": {
         "targetName": "test"
       },
-      "exclude": ["apps/advent-of-code-2025-e2e/**/*"]
+      "exclude": ["apps/advent-of-code-2026-e2e/**/*"]
     }
   ],
   "targetDefaults": {

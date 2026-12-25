@@ -1,5 +1,5 @@
 {
-  "name": "@scs-aoc-2025/math-utils",
+  "name": "@scs-aoc-2026/math-utils",
   "version": "0.0.1",
   "private": true,
   "main": "./dist/index.js",
@@ -8,7 +8,7 @@
   "exports": {
     "./package.json": "./package.json",
     ".": {
-      "@advent-of-code-2025/source": "./src/index.ts",
+      "@advent-of-code-2026/source": "./src/index.ts",
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "default": "./dist/index.js"

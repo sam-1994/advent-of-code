@@ -16,7 +16,7 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@advent-of-code-2025/source"],
+    "customConditions": ["@advent-of-code-2026/source"],
     "noUncheckedSideEffectImports": false,
     "types": ["*"],
     "esModuleInterop": false,
