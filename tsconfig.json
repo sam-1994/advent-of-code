@@ -42,5 +42,8 @@
     {
       "path": "./challenges/day12"
     }
-  ]
+  ],
+  "compilerOptions": {
+    "ignoreDeprecations": "6.0"
+  }
 }
