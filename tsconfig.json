@@ -1,0 +1,46 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./libs/math-utils"
+    },
+    {
+      "path": "./challenges/day01"
+    },
+    {
+      "path": "./challenges/day02"
+    },
+    {
+      "path": "./challenges/day03"
+    },
+    {
+      "path": "./challenges/day04"
+    },
+    {
+      "path": "./challenges/day05"
+    },
+    {
+      "path": "./challenges/day06"
+    },
+    {
+      "path": "./challenges/day07"
+    },
+    {
+      "path": "./challenges/day08"
+    },
+    {
+      "path": "./challenges/day09"
+    },
+    {
+      "path": "./challenges/day10"
+    },
+    {
+      "path": "./challenges/day11"
+    },
+    {
+      "path": "./challenges/day12"
+    }
+  ]
+}
