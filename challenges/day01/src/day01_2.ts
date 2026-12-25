@@ -1,29 +1,27 @@
 import { Input } from './get-input';
 
 export function solve(input: Input): number {
-  let position = 50;
-  let solution = 0;
+  const numberCountMap = new Map<number, number>();
 
-  for (const command of input) {
-    const previousPosition = position;
-    let value = command.value;
-    solution += Math.floor(value / 100);
-    value = value % 100;
-
-    if (command.direction === 'L') {
-      position -= value;
-    } else if (command.direction === 'R') {
-      position += value;
-    }
-
-    if(position >= 100) {
-      solution++;
-    } else if(previousPosition !== 0 && position <= 0) {
-      solution++;
-    }
-    position = (position + 100) % 100; // Keep position within 0-99
-
+  for (let i = 0; i < input.length; i++) {
+    const number = input[i];
+    const count = numberCountMap.get(number) ?? 0;
+    numberCountMap.set(number, count + 1);
   }
 
-  return solution;
+  const numberCount = Array.from(numberCountMap.entries()).sort(
+    (first, second) => second[1] - first[1]
+  );
+
+  if (numberCount.length < 3) {
+    throw new Error(
+      'Not enough unique numbers in input to calculate the product of the three most common numbers.'
+    );
+  }
+
+  const leastCommonNumbers = numberCount
+    .slice(numberCount.length - 3)
+    .map(([number]) => number);
+
+  return leastCommonNumbers[0] * leastCommonNumbers[1] * leastCommonNumbers[2];
 }

@@ -6,10 +6,10 @@ const inputExample = getInput(`${__dirname}/assets/example.txt`);
 
 describe('Day 01', () => {
   it('should solve example for part 1', () => {
-    expect(solve1(inputExample)).toBe(3);
+    expect(solve1(inputExample)).toBe(186276);
   });
 
   it('should solve example for part 2', () => {
-    expect(solve2(inputExample)).toBe(6);
+    expect(solve2(inputExample)).toBe(193050);
   });
 });
