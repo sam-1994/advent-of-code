@@ -1,0 +1,29 @@
+{
+  "name": "2023-day13",
+  "projectType": "application",
+  "sourceRoot": "challenges/2023/day13",
+  "tags": [
+    "year:2023",
+    "day:13"
+  ],
+  "targets": {
+    "run-day13_1": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node -r ts-node/register/transpile-only challenges/2023/day13/day13_1.ts",
+        "env": {
+          "TS_NODE_PROJECT": "challenges/2023/tsconfig.json"
+        }
+      }
+    },
+    "run-day13_2": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node -r ts-node/register/transpile-only challenges/2023/day13/day13_2.ts",
+        "env": {
+          "TS_NODE_PROJECT": "challenges/2023/tsconfig.json"
+        }
+      }
+    }
+  }
+}

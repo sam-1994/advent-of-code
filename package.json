@@ -39,6 +39,7 @@
   },
   "workspaces": [
     "libs/math-utils",
-    "challenges/*"
+    "challenges/*",
+    "challenges/*/day*"
   ]
 }

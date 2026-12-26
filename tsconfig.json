@@ -7,40 +7,49 @@
       "path": "./libs/math-utils"
     },
     {
-      "path": "./challenges/day01"
+      "path": "./challenges/2026/day01"
     },
     {
-      "path": "./challenges/day02"
+      "path": "./challenges/2026/day02"
     },
     {
-      "path": "./challenges/day03"
+      "path": "./challenges/2026/day03"
     },
     {
-      "path": "./challenges/day04"
+      "path": "./challenges/2025/day01"
     },
     {
-      "path": "./challenges/day05"
+      "path": "./challenges/2025/day02"
     },
     {
-      "path": "./challenges/day06"
+      "path": "./challenges/2025/day03"
     },
     {
-      "path": "./challenges/day07"
+      "path": "./challenges/2025/day04"
     },
     {
-      "path": "./challenges/day08"
+      "path": "./challenges/2025/day05"
     },
     {
-      "path": "./challenges/day09"
+      "path": "./challenges/2025/day06"
     },
     {
-      "path": "./challenges/day10"
+      "path": "./challenges/2025/day07"
     },
     {
-      "path": "./challenges/day11"
+      "path": "./challenges/2025/day08"
     },
     {
-      "path": "./challenges/day12"
+      "path": "./challenges/2025/day09"
+    },
+    {
+      "path": "./challenges/2025/day10"
+    },
+    {
+      "path": "./challenges/2025/day11"
+    },
+    {
+      "path": "./challenges/2025/day12"
     }
   ],
   "compilerOptions": {

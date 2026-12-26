@@ -1,0 +1,28 @@
+{
+  "name": "2024-day16",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "challenges/2024/day16/src",
+  "projectType": "application",
+  "tags": [],
+  "targets": {
+    "serve": {
+      "executor": "@nx/js:node",
+      "defaultConfiguration": "development",
+      "dependsOn": [
+        "build"
+      ],
+      "options": {
+        "buildTarget": "2024-day16:build",
+        "runBuildTargetDependencies": false
+      },
+      "configurations": {
+        "development": {
+          "buildTarget": "2024-day16:build:development"
+        },
+        "production": {
+          "buildTarget": "2024-day16:build:production"
+        }
+      }
+    }
+  }
+}
