@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/schema",
+  "$id": "ChallengeGenerator",
+  "title": "Create an Advent of Code challenge",
+  "type": "object",
+  "properties": {
+    "year": { "type": "integer", "minimum": 2015, "description": "Advent of Code year" },
+    "day": { "type": "integer", "minimum": 1, "maximum": 25, "description": "Challenge day" }
+  },
+  "additionalProperties": false
+}

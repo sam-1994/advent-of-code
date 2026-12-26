@@ -42,6 +42,15 @@ To generate a new application, use:
 npx nx g @nx/node:app demo
 ```
 
+Eine neue Advent-of-Code-Challenge kannst du mit dem lokalen Generator anlegen.
+Jahr und Tag lassen sich als Optionen übergeben; fehlende Werte werden abgefragt:
+
+```sh
+npx nx g ./tools/generators/challenge:challenge --year=2026 --day=4
+npx nx g ./tools/generators/challenge:challenge --year=2026
+npx nx g ./tools/generators/challenge:challenge
+```
+
 To generate a new library, use:
 
 ```sh

@@ -41,6 +41,21 @@
         "targetName": "test"
       },
       "exclude": ["apps/advent-of-code-2026-e2e/**/*"]
+    },
+    "@nx/js/tsx",
+    {
+      "plugin": "@nx/js/typescript",
+      "include": ["challenges/2026/day04/*", "challenges/2026/c2026-day04/*"],
+      "options": {
+        "typecheck": false,
+        "build": {
+          "targetName": "build",
+          "configName": "tsconfig.app.json",
+          "buildDepsName": "build-deps",
+          "watchDepsName": "watch-deps",
+          "skipBuildCheck": true
+        }
+      }
     }
   ],
   "targetDefaults": {

@@ -1,0 +1,5 @@
+import { Input } from './get-input';
+
+export function solve(input: Input): number {
+  throw new Error('Not implemented');
+}
