@@ -45,7 +45,11 @@
     "@nx/js/tsx",
     {
       "plugin": "@nx/js/typescript",
-      "include": ["challenges/2026/day04/*", "challenges/2026/c2026-day04/*"],
+      "include": [
+        "challenges/2026/day04/*",
+        "challenges/2026/c2026-day04/*",
+        "challenges/2026/day05/*"
+      ],
       "options": {
         "typecheck": false,
         "build": {
