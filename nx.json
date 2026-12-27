@@ -48,7 +48,8 @@
       "include": [
         "challenges/2026/day04/*",
         "challenges/2026/c2026-day04/*",
-        "challenges/2026/day05/*"
+        "challenges/2026/day05/*",
+        "challenges/2026/day06/*"
       ],
       "options": {
         "typecheck": false,
