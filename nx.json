@@ -51,7 +51,8 @@
         "challenges/2026/day05/*",
         "challenges/2026/day06/*",
         "challenges/2026/day07/*",
-        "challenges/2026/day08/*"
+        "challenges/2026/day08/*",
+        "challenges/2026/day09/*"
       ],
       "options": {
         "typecheck": false,
