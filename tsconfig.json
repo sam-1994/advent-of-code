@@ -20,6 +20,9 @@
     },
     {
       "path": "./challenges/2026/day07"
+    },
+    {
+      "path": "./challenges/2026/day08"
     }
   ],
   "compilerOptions": {
