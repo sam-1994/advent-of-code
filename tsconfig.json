@@ -29,6 +29,9 @@
     },
     {
       "path": "./challenges/2026/day10"
+    },
+    {
+      "path": "./challenges/2026/day11"
     }
   ],
   "compilerOptions": {
