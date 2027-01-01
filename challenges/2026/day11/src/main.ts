@@ -1,6 +1,6 @@
 import path from 'node:path';
 import { solve as solve1 } from './day11_1';
-import { solve as solve2 } from './day11_2';
+import { solve as solve2 } from './day11_2_2';
 import { getInput } from './get-input';
 
 const input = getInput(path.resolve(__dirname, 'assets/input.txt'));
