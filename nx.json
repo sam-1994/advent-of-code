@@ -52,7 +52,8 @@
         "challenges/2026/day06/*",
         "challenges/2026/day07/*",
         "challenges/2026/day08/*",
-        "challenges/2026/day09/*"
+        "challenges/2026/day09/*",
+        "challenges/2026/day10/*"
       ],
       "options": {
         "typecheck": false,
